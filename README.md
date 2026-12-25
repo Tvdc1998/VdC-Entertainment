@@ -6,6 +6,7 @@
   Android &middot; Android TV &middot; Windows Desktop &middot; Samsung Tizen TV</p>
 </div>
 
+for suggestions or info mail: vdcstudios@outlook.com
 ---
 
 ## What is VdC Entertainment?
